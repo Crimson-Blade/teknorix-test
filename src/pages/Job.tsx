@@ -97,7 +97,7 @@ export default function Job() {
         shareUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`
         break
       case "linkedin":
-        shareUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`
+        shareUrl = `https://www.linkedin.com/feed/?shareActive=true&text=${encodeURIComponent(text)} ${encodeURIComponent(url)} %23TeknorixJobs`
         break
       case "twitter":
         shareUrl = `https://twitter.com/intent/tweet?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`
@@ -135,7 +135,7 @@ export default function Job() {
     <div className="min-h-screen">
       <div className="max-w-7xl mx-auto p-6">
         {/* Back Button */}
-        <Button variant="ghost" className="mb-6" onClick={() => navigate(-1)}>
+        <Button variant="ghost" className="mb-6" onClick={() => navigate("/")}>
           <ArrowLeft className="h-4 w-4 mr-2" />
           Back to Jobs
         </Button>
